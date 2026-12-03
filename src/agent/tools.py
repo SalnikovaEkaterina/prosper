@@ -45,6 +45,7 @@ def register_tools(mcp: FastMCP):
     def get_prosper_parameter(tag: str) -> str:
         """
         Читает значение параметра из модели PROSPER по его тегу.
+        ВАЖНО: Точные имена тегов, единицы измерения и допустимые диапазоны смотри в файле `prosper_tags.md` в корне проекта.
         Возвращает AgentResult в формате JSON.
         """
         if not prosper.session_id:
@@ -61,6 +62,7 @@ def register_tools(mcp: FastMCP):
     def set_prosper_parameter(tag: str, value: str) -> str:
         """
         Устанавливает значение параметра в модели PROSPER.
+        ВАЖНО: Точные имена тегов, единицы измерения и допустимые диапазоны смотри в файле `prosper_tags.md` в корне проекта.
         Возвращает AgentResult в формате JSON.
         """
         if not prosper.session_id:
@@ -78,6 +80,7 @@ def register_tools(mcp: FastMCP):
         """
         Запускает расчет в PROSPER. 
         Доступные команды: pvt_calculate, inflow_calculate, system_calculate.
+        ВАЖНО: Точные имена тегов, единицы измерения и допустимые диапазоны смотри в файле `prosper_tags.md` в корне проекта.
         Возвращает AgentResult в формате JSON.
         """
         if not prosper.session_id:
